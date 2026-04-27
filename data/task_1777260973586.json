@@ -1,0 +1,193 @@
+{
+  "taskId": "task_1777260973586",
+  "keyword": "iPhone 15 Pro",
+  "timestamp": "2026-04-27T03:36:13.587Z",
+  "products": [
+    {
+      "id": "jd_1777260973586_0",
+      "name": "iPhone 15 Pro 京东版 1",
+      "price": 2036,
+      "sales": 2601,
+      "rating": 4.8,
+      "shop": "京东官方旗舰店",
+      "url": "https://example.com/jd/0",
+      "platform": "京东",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=iPhone%2015%20Pro&image_size=square",
+      "crawlTime": "2026-04-27T03:36:13.586Z"
+    },
+    {
+      "id": "jd_1777260973587_1",
+      "name": "iPhone 15 Pro 京东版 2",
+      "price": 7622,
+      "sales": 8092,
+      "rating": 4.8,
+      "shop": "京东官方旗舰店",
+      "url": "https://example.com/jd/1",
+      "platform": "京东",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=iPhone%2015%20Pro&image_size=square",
+      "crawlTime": "2026-04-27T03:36:13.587Z"
+    },
+    {
+      "id": "jd_1777260973587_2",
+      "name": "iPhone 15 Pro 京东版 3",
+      "price": 9926,
+      "sales": 3057,
+      "rating": 4.1,
+      "shop": "京东官方旗舰店",
+      "url": "https://example.com/jd/2",
+      "platform": "京东",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=iPhone%2015%20Pro&image_size=square",
+      "crawlTime": "2026-04-27T03:36:13.587Z"
+    },
+    {
+      "id": "jd_1777260973587_3",
+      "name": "iPhone 15 Pro 京东版 4",
+      "price": 7542,
+      "sales": 3857,
+      "rating": 4.1,
+      "shop": "京东官方旗舰店",
+      "url": "https://example.com/jd/3",
+      "platform": "京东",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=iPhone%2015%20Pro&image_size=square",
+      "crawlTime": "2026-04-27T03:36:13.587Z"
+    },
+    {
+      "id": "jd_1777260973587_4",
+      "name": "iPhone 15 Pro 京东版 5",
+      "price": 4929,
+      "sales": 1571,
+      "rating": 4.6,
+      "shop": "京东官方旗舰店",
+      "url": "https://example.com/jd/4",
+      "platform": "京东",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=iPhone%2015%20Pro&image_size=square",
+      "crawlTime": "2026-04-27T03:36:13.587Z"
+    },
+    {
+      "id": "taobao_1777260973587_0",
+      "name": "iPhone 15 Pro 淘宝版 1",
+      "price": 8159,
+      "sales": 4367,
+      "rating": 4,
+      "shop": "淘宝官方旗舰店",
+      "url": "https://example.com/taobao/0",
+      "platform": "淘宝",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=iPhone%2015%20Pro&image_size=square",
+      "crawlTime": "2026-04-27T03:36:13.587Z"
+    },
+    {
+      "id": "taobao_1777260973587_1",
+      "name": "iPhone 15 Pro 淘宝版 2",
+      "price": 7406,
+      "sales": 4788,
+      "rating": 4.8,
+      "shop": "淘宝官方旗舰店",
+      "url": "https://example.com/taobao/1",
+      "platform": "淘宝",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=iPhone%2015%20Pro&image_size=square",
+      "crawlTime": "2026-04-27T03:36:13.587Z"
+    },
+    {
+      "id": "taobao_1777260973587_2",
+      "name": "iPhone 15 Pro 淘宝版 3",
+      "price": 6919,
+      "sales": 2877,
+      "rating": 4.5,
+      "shop": "淘宝官方旗舰店",
+      "url": "https://example.com/taobao/2",
+      "platform": "淘宝",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=iPhone%2015%20Pro&image_size=square",
+      "crawlTime": "2026-04-27T03:36:13.587Z"
+    },
+    {
+      "id": "taobao_1777260973587_3",
+      "name": "iPhone 15 Pro 淘宝版 4",
+      "price": 6033,
+      "sales": 3407,
+      "rating": 4.5,
+      "shop": "淘宝官方旗舰店",
+      "url": "https://example.com/taobao/3",
+      "platform": "淘宝",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=iPhone%2015%20Pro&image_size=square",
+      "crawlTime": "2026-04-27T03:36:13.587Z"
+    },
+    {
+      "id": "taobao_1777260973587_4",
+      "name": "iPhone 15 Pro 淘宝版 5",
+      "price": 2788,
+      "sales": 9828,
+      "rating": 4.3,
+      "shop": "淘宝官方旗舰店",
+      "url": "https://example.com/taobao/4",
+      "platform": "淘宝",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=iPhone%2015%20Pro&image_size=square",
+      "crawlTime": "2026-04-27T03:36:13.587Z"
+    },
+    {
+      "id": "pdd_1777260973587_0",
+      "name": "iPhone 15 Pro 拼多多版 1",
+      "price": 5858,
+      "sales": 1454,
+      "rating": 4.9,
+      "shop": "拼多多官方旗舰店",
+      "url": "https://example.com/pdd/0",
+      "platform": "拼多多",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=iPhone%2015%20Pro&image_size=square",
+      "crawlTime": "2026-04-27T03:36:13.587Z"
+    },
+    {
+      "id": "pdd_1777260973587_1",
+      "name": "iPhone 15 Pro 拼多多版 2",
+      "price": 5290,
+      "sales": 7279,
+      "rating": 4.4,
+      "shop": "拼多多官方旗舰店",
+      "url": "https://example.com/pdd/1",
+      "platform": "拼多多",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=iPhone%2015%20Pro&image_size=square",
+      "crawlTime": "2026-04-27T03:36:13.587Z"
+    },
+    {
+      "id": "pdd_1777260973587_2",
+      "name": "iPhone 15 Pro 拼多多版 3",
+      "price": 3928,
+      "sales": 1004,
+      "rating": 4.9,
+      "shop": "拼多多官方旗舰店",
+      "url": "https://example.com/pdd/2",
+      "platform": "拼多多",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=iPhone%2015%20Pro&image_size=square",
+      "crawlTime": "2026-04-27T03:36:13.587Z"
+    },
+    {
+      "id": "pdd_1777260973587_3",
+      "name": "iPhone 15 Pro 拼多多版 4",
+      "price": 4616,
+      "sales": 319,
+      "rating": 4.5,
+      "shop": "拼多多官方旗舰店",
+      "url": "https://example.com/pdd/3",
+      "platform": "拼多多",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=iPhone%2015%20Pro&image_size=square",
+      "crawlTime": "2026-04-27T03:36:13.587Z"
+    },
+    {
+      "id": "pdd_1777260973587_4",
+      "name": "iPhone 15 Pro 拼多多版 5",
+      "price": 2067,
+      "sales": 243,
+      "rating": 4.2,
+      "shop": "拼多多官方旗舰店",
+      "url": "https://example.com/pdd/4",
+      "platform": "拼多多",
+      "image": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=iPhone%2015%20Pro&image_size=square",
+      "crawlTime": "2026-04-27T03:36:13.587Z"
+    }
+  ],
+  "statistics": {
+    "averagePrice": 5674.6,
+    "lowestPrice": 2036,
+    "highestPrice": 9926,
+    "totalProducts": 15
+  }
+}
